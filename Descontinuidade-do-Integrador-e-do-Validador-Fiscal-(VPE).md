@@ -30,7 +30,7 @@ Notamos que desde o comunicado da descontinuidade do Integrador, tem surgido mui
 		
 	Se tiver dúvidas sobre esses campos, basta consultar a ER 2.29.04 neste link: https://servicos.sefaz.ce.gov.br/internet/download/projetomfe/Especificacao_SAT_v_ER_2_29_04.pdf.
 	
-**6 - E a emissão de NFC-e também. E no meu caso?**  
+**6 - Faço a emissão de NFC-e também. E no meu caso?**  
 	No caso da Emissão da NFC-e, a solicitação anteriormente era apenas via Integrador, mas agora já pode ser feita de forma direta, semelhante aos outros estados que utilizam a NFC-e. Os webservices para cada evento estão disponíveis em http://nfce.sefaz.ce.gov.br/pages/informacoes/web_services.jsf.
 	É importante ressaltar que, ao contrario do que ocorre em SP, no CE é a NFCe que pode ser utilizada como contingência para o MFe.
 
