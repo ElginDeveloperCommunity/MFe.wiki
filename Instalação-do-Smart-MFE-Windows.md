@@ -1,7 +1,7 @@
 ### DOWNLOAD
 Para instalação será necessário baixar e instalar (na sequencia) os drivers abaixo:  
 <br> 
-1 - [Driver USB](https://github.com/ElginDeveloperCommunity/MFe/blob/master/Elgin/SMART%20MFe/Drivers/1.Elgin_MFE_Smart_v1.4.zip) do equipamento   
+1 - [Driver USB](https://github.com/ElginDeveloperCommunity/MFe/blob/master/Elgin/SMART%20MFe/Drivers/1.Elgin_MFE_Smart_v1.4.zip)   
 2 - [Driver MFE da SEFAZ-CE](https://github.com/ElginDeveloperCommunity/MFe/blob/master/Elgin/SMART%20MFe/Drivers/DriverMFE_Instalador-x86-01.05.18.exe)<br>
 3 - [Ativador Elgin Tools](https://github.com/ElginDeveloperCommunity/MFe/blob/master/Elgin/SMART%20MFe/Ativador/AtivadorSmartMFEElgin_v1.1.12.exe)<br>
 
