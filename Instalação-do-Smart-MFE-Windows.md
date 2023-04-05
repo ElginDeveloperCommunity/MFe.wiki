@@ -59,4 +59,4 @@ Abra o gerenciador de dispositivos, clique com o botão direito do mouse no disp
 3. Se comunicar, a instalação foi um sucesso! Caso apresente algum erro, reveja os passos anteriores e refaça o processo<br>
 
 
-_`Wiki criada em 05/04/23 por R.S`_
+_`FAQ criada em 05/04/23 por R.S`_
