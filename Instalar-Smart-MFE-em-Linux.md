@@ -1,4 +1,4 @@
-1. Acessar o site da SEFAZ, e baixar o driver comunicador compativel com a versão (32 ou 64)[Clique Aqui](https://cfe.sefaz.ce.gov.br/mfe/informacoes/downloads#/) para acesso ao site<br>
+1. Acessar o [site da SEFAZ-CE](https://cfe.sefaz.ce.gov.br/mfe/informacoes/downloads#/), e baixar o driver comunicador compativel com a versão(x86 ou x64)<br><br>
 ![image](https://user-images.githubusercontent.com/19579349/230102605-38e5cc05-cd24-42ee-b547-3ed80780a39a.png)
 
 2. No computador, conectar o Smart MFE via USB, e aguarde o mesmo estabilizar os leds
