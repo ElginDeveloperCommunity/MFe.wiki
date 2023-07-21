@@ -7,6 +7,7 @@ Para instalação será necessário baixar e instalar (na sequencia) os drivers 
 
 ### **Instalação Driver USB**<br>
 1. Após baixar o driver USB, extraia e abra o executavel "1.Elgin_MFE_Smart_v1.4" executando como administrador<br>
+
 ![image](https://user-images.githubusercontent.com/19579349/230087990-c7ea6336-4b08-4e18-a0f1-d4dd349302e1.png)
 <br>
 2. Após finalizar a instalação, o MFE precisa aparecer como "ELGIN SAT" no gerenciador de dispositivos<br>
