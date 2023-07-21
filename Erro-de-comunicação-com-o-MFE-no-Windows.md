@@ -39,3 +39,5 @@ Perceba que agora aparece como "Elgin SAT" e o número da porta COM em dispositi
 Caso ele esteja subindo com o driver do SAT, será necessário realizar a instalação completa do MFE. Para isso, [Clique Aqui!](https://github.com/ElginDeveloperCommunity/MFe/wiki/Instala%C3%A7%C3%A3o-do-Smart-MFE-Windows)
 
 Caso ainda assim fique apresentando erro de comunicação, desconecte a USB do MFE, abra a tampa traseira (se o modelo tiver bateria) e desconecte a bateria do equipamento, forçando ele a desligar. Nesse mesmo tempo, reinicie o computador! Agora conecte novamente a bateria e o cabo USB no computador, verifique se o driver esta correto no gerenciador de dispositivos e o driver da SEFAZ "verdinho" proximo ao relogio do computador. Caso esteja tudo OK, faça um novo teste de comunicação com o ELGIN TOOLS
+
+`FAQ criada por R.S em 21/07/2023`
