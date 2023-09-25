@@ -6,6 +6,6 @@ Consulte a legenda dos LEDs indicativos dos SAT/MFE Elgin modelos Linker, Smart 
 
 ### **Modelo Smart e Smart Light**
 
-![image](https://github.com/ElginDeveloperCommunity/MFe/assets/19579349/f281175b-10d7-45a4-a226-de6b0ae8dcee)
+![image](https://github.com/ElginDeveloperCommunity/MFe/assets/19579349/84bcd92a-b29f-4781-ac95-0ef7057b6f50)
 
 `FAQ criada em 17/06/23 por R.S`
