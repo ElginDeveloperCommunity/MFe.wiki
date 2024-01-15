@@ -36,8 +36,15 @@ Abra o gerenciador de dispositivos, clique com o botão direito do mouse no disp
 8 - Perceba que agora aparece como "Elgin SAT" e o número da porta COM em dispositivos e impressoras<br>
 ![image](https://user-images.githubusercontent.com/19579349/230091462-fe207a2c-e41d-403b-9212-0de63aec45ac.png)
 
-9 - Caso ele esteja subindo com o driver do SAT, será necessário realizar a instalação completa do MFE. Para isso, [Clique Aqui!](https://github.com/ElginDeveloperCommunity/MFe/wiki/Instala%C3%A7%C3%A3o-do-Smart-MFE-Windows)
 
-10 - Caso ainda assim fique apresentando erro de comunicação, desconecte a USB do MFE, abra a tampa traseira (se o modelo tiver bateria) e desconecte a bateria do equipamento, forçando ele a desligar. Nesse mesmo tempo, reinicie o computador! Agora conecte novamente a bateria e o cabo USB no computador, verifique se o driver esta correto no gerenciador de dispositivos e o driver da SEFAZ "verdinho" proximo ao relogio do computador. Caso esteja tudo OK, faça um novo teste de comunicação com o ELGIN TOOLS
+9 - Se acontecer de realizar o processo acima, e o driver ficar com um alerta, significa que seu computador esta barrando o driver do MFE. Nesse caso você precisa desabilitar a imposição de assinatura de drivers do Windows. No Google existem vários "passo-a-passo" ensinando como realizar a configuração, entrando no modo de segurança do Windows (não dá para fazer por acesso remoto)
+
+![image](https://github.com/ElginDeveloperCommunity/MFe/assets/19579349/3cb5273e-e8b9-4546-8eae-c5e789d77dae)
+
+Após realizar a configuração, refaça a instalação do MFE a partir do passo 1.
+
+10 - Caso ele esteja subindo com o driver do SAT, será necessário realizar a instalação completa do MFE. Para isso, [Clique Aqui!](https://github.com/ElginDeveloperCommunity/MFe/wiki/Instala%C3%A7%C3%A3o-do-Smart-MFE-Windows)
+
+11 - Caso ainda assim fique apresentando erro de comunicação, desconecte a USB do MFE, abra a tampa traseira (se o modelo tiver bateria) e desconecte a bateria do equipamento, forçando ele a desligar. Nesse mesmo tempo, reinicie o computador! Agora conecte novamente a bateria e o cabo USB no computador, verifique se o driver esta correto no gerenciador de dispositivos e o driver da SEFAZ "verdinho" proximo ao relogio do computador. Caso esteja tudo OK, faça um novo teste de comunicação com o ELGIN TOOLS
 
 `FAQ criada por R.S em 21/07/2023`
