@@ -52,7 +52,7 @@ Para realizar o bloqueio abra o Elgin tools e altere de “SAT” para “MFE”
 
 ![image](https://github.com/user-attachments/assets/85fd7316-2271-4caa-aa5e-1fa60ae18544)
 
-Então digite o código de ativação do seu equipamento, e clique em “Entrar”. Caso não saiba o seu código, será necessário alterá-lo...
+Então digite o código de ativação do seu equipamento, e clique em “Entrar”. Caso não saiba o seu código, [clique aqui](https://github.com/ElginDeveloperCommunity/MFe/wiki/Smart-MFE-%E2%80%90-Trocar-c%C3%B3digo-de-ativa%C3%A7%C3%A3o) pois será necessário alterá-lo...
 
 ![image](https://github.com/user-attachments/assets/146640b5-35f6-44aa-bfee-609b4c0a2f07)
 
@@ -68,3 +68,4 @@ Então o MFE irá reiniciar e no visor aparecerá a informação “MFe não Ati
 
 ![image](https://github.com/user-attachments/assets/58b849fd-1a6e-4313-b831-c4c556f4d170)
 
+`Faq criada em 12/08/24 por R.S`
