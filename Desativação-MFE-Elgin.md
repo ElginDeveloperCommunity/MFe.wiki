@@ -23,7 +23,7 @@ Na coluna “Versão SWB” compare o modelo com a versão de software do visor 
 
 ![image](https://github.com/user-attachments/assets/73373176-d34e-4386-889a-c470317dfc28)
 
-Caso identifique a necessidade de atualização do MFE, clique aqui e siga os passos da FAQ atualização
+Caso identifique a necessidade de atualização do MFE, [clique aqui](https://github.com/ElginDeveloperCommunity/MFe/wiki/Atualizar-Firmware-do-MFE) e siga os passos da FAQ atualização
 
 ## Solicitando a desativação do equipamento na SEFAZ-CE
 
