@@ -2,7 +2,7 @@ Para atualizar o módulo, abra o Elgin tools e altere de “SAT” para “MFE�
 
 ![image](https://github.com/user-attachments/assets/442b9692-efa2-478b-acec-cbfcf1137f87)
 
-Então digite o código de ativação do seu equipamento, e clique em “Entrar”, caso não saiba o seu código, será necessário alterá-lo. Para acessar o processo de alteração do código de ativação, clique aqui!
+Então digite o código de ativação do seu equipamento, e clique em “Entrar”, caso não saiba o seu código, será necessário alterá-lo. Para acessar o processo de alteração do código de ativação, [clique aqui!](https://github.com/ElginDeveloperCommunity/MFe/wiki/Smart-MFE-%E2%80%90-Trocar-c%C3%B3digo-de-ativa%C3%A7%C3%A3o)
 
 ![image](https://github.com/user-attachments/assets/0c649098-681d-4a9e-80f7-8b2658bcf48b)
 
