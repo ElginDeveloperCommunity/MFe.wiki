@@ -27,6 +27,9 @@ A SEFAZ-CE autorizou os proprios fabricantes a desenvolverem sua propria dll par
 6 - Caso retorne as informações do MFE, seu equipamento está pronto para uso com o novo driver. Lembre-se de trocar a dll também na pasta do seu sistema de vendas. 
 
 ## POSSÍVEIS ERROS
+
+0 - Verifique no visor do seu equipamento se o mesmo se encontra com a versão inferior a 04.00.05. Versões inferiores a essa, não funciona com esse novo driver, devido as configurações embutidas no equipamento para que ele funcionasse apenas com o driver da SEFAZ. Nesse caso, será necessário atualizar o equipamento para a versão mais atual disponivel para o seu modelo...
+
 1 - Caso seu MFE continue não comunicando com o Elgin tools, confirme se no gerenciador de dispositivos verifique se o MFE aparece como **Smart MFE** lá nas opções de **"DISPOSITIVOS DE BARRAMENTO SERIAL UNIVERSAL"**. Caso não esteja como informado acima, Clica com o botão direito do mouse, seleciona "atualizar drivers". Em seguida, selecione "Procurar Software de driver no computador" e depois "Permitir que eu escolha em uma lista de drivers disponiveis em meu computador". Se não aparecer na primeira lista, desmarque a caixinha "Mostrar Hardware compativel" e procure por "Smart MFE" nas novas opções que apareceram. Após isso, basta clicar em AVANÇAR e finalizar a instalação. Se necessário, reinicie o computador.
 
 2 - Caso o erro persista mesmo após o procedimento 1, faça um teste de instalação em um outro computador e verifique se o comportamento é o mesmo.
