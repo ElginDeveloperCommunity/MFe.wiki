@@ -4,11 +4,11 @@ A SEFAZ-CE autorizou os proprios fabricantes a desenvolverem sua propria dll par
 
 1 - Baixe e instale o driver "mfeelgin-8.2.1-win32.exe" como administrador
 
-![image](https://github.com/user-attachments/assets/9aca2311-9394-436b-9df0-aeb6fc4d6dee)
+![image](https://github.com/user-attachments/assets/d9178eeb-53bb-4313-938c-e55a962779f5)
 
 2 - Após finalizar a instalação, localize na pasta **C:\Program Files (x86)\mfeelgin 8.2.1** (ou **C:\Program Files\mfeelgin 8.2.1**), pasta **"lib"** o arquivo **mfe.dll**.
 
-![image](https://github.com/user-attachments/assets/a9bc3deb-b97b-44cb-b6c4-f4e138888fce)
+![image](https://github.com/user-attachments/assets/dc296a30-487d-4d33-8b34-bd7698d61038)
 
 ![image](https://github.com/user-attachments/assets/ed9d1b29-ac74-4865-b9d0-9236a3401b85)
 
