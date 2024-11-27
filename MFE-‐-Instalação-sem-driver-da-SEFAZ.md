@@ -2,17 +2,17 @@ A SEFAZ-CE autorizou os proprios fabricantes a desenvolverem sua propria dll par
 
 ## INSTALAÇÃO
 
-1 - Baixe e instale o driver "mfeelgin-8.2.1-win32.exe" como administrador
+1 - Baixe e instale o driver "[mfeelgin-1.0.0-win32.exe](https://github.com/ElginDeveloperCommunity/MFe/tree/master/Elgin/SMART%20MFe/Drivers/Drivers%20novos)" como administrador
 
 ![image](https://github.com/user-attachments/assets/d9178eeb-53bb-4313-938c-e55a962779f5)
 
-2 - Após finalizar a instalação, localize na pasta **C:\Program Files (x86)\mfeelgin 8.2.1** (ou **C:\Program Files\mfeelgin 8.2.1**), pasta **"lib"** o arquivo **mfe.dll**.
+2 - Após finalizar a instalação, localize na pasta **C:\Program Files (x86)\mfeelgin 1.0.0** (ou **C:\Program Files\mfeelgin 1.0.0**), pasta **"lib"** o arquivo **mfe.dll**.
 
 ![image](https://github.com/user-attachments/assets/dc296a30-487d-4d33-8b34-bd7698d61038)
 
 ![image](https://github.com/user-attachments/assets/ed9d1b29-ac74-4865-b9d0-9236a3401b85)
 
-3 - Copie essa dll, e substitua na pasta do elgin tools para fazer um teste de comunicação (_**e no seu sistema também**_)
+3 - Copie essa dll, e substitua na pasta do [elgin tools](https://github.com/ElginDeveloperCommunity/MFe/blob/master/Elgin/SMART%20MFe/Ativador/AtivadorSmartMFEElgin_v1.1.12.exe) para fazer um teste de comunicação (_**e no seu sistema também**_)
 
 ![image](https://github.com/user-attachments/assets/c7654fff-334f-4c73-b98a-e980475f6154)
 
