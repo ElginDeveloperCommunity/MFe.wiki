@@ -2,7 +2,7 @@ A SEFAZ-CE autorizou os proprios fabricantes a desenvolverem sua propria dll par
 
 ## INSTALAÇÃO
 
-1 - Baixe e instale o driver "[mfeelgin-1.0.0-win32.exe](https://github.com/ElginDeveloperCommunity/MFe/tree/master/Elgin/SMART%20MFe/Drivers/Drivers%20novos)" como administrador
+1 - Baixe e instale o driver "[mfeelgin-1.0.0.exe](https://github.com/ElginDeveloperCommunity/MFe/tree/master/Elgin/SMART%20MFe/Drivers/Drivers%20novos)" como administrador
 
 ![image](https://github.com/user-attachments/assets/d9178eeb-53bb-4313-938c-e55a962779f5)
 
